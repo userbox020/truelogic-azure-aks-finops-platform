@@ -1,0 +1,12 @@
+{
+  "name": "merchant-capital-api",
+  "environment": "production",
+  "region": "eastus2",
+  "monthly_request_millions": 45,
+  "data_classification": "financial",
+  "requires_sql": true,
+  "requires_private_cluster": true,
+  "min_replicas": 3,
+  "max_replicas": 12,
+  "container_image": "merchant-capital-api:1.0.0"
+}
